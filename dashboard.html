@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doccure</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     <nav class="navbar navbar-expand-lg bg-body-tertiary w-100">
+  <div class="container py-3">
+    <a class="navbar-brand" href="#"></a><img src="./images/logo/imgi_4_logo.svg" alt="">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+        <li class="nav-item dropdown">
+          <a class="nav-link fw-semibold text-dark active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Home <i class="fa-solid fa-angle-down"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link fw-semibold text-dark " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Doctors <i class="fa-solid fa-angle-down"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link fw-semibold text-dark " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Patients <i class="fa-solid fa-angle-down"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link fw-semibold text-dark" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Pharmacy <i class="fa-solid fa-angle-down"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link fw-semibold text-dark " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Pages <i class="fa-solid fa-angle-down"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link fw-semibold text-dark " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Blog <i class="fa-solid fa-angle-down"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link fw-semibold text-dark " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Admin <i class="fa-solid fa-angle-down"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+
+      </ul>
+        <a href="" class="text-dark   search-icon fs-13px"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="" class="text-dark   fs-13px  notification-icon  rounded-circle"><i class="fa-solid fa-bell"></i></a>
+        <a href="" class="braille-icon border "><i class="fa-solid fa-braille"></i></a>
+        <a href="" class="profile-img"><img src="./images/dashboard/imgi_23_doctor-profile-img.jpg" alt=""></a>
+    </div>
+  </div>
+</nav>
+
+
+
+    <div class="dashboard">
+            <div class="dashboard-header d-flex flex-column justify-content-center align-items-md-center  position-relative">
+                <span class="d-flex align-items-center justify-content-center">
+                    <a href=""><i class="fa-solid fa-house"></i></a>
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <p class="text-secondary mb-0 fw-semibold">Doctor</p>
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <p class="  mb-0 fw-semibold">Dashboard</p>
+                </span>
+                <h2 class="mt-2 fw-bold">Dashboard</h2>
+                <div class="header-imgs">
+                    <img src="./images/dashboard/imgi_25_breadcrumb-bg-02.png" class="img1" alt="">
+                    <img src="./images/dashboard/imgi_24_breadcrumb-bg-01.png" alt="" class="img2">
+                </div>
+            </div>
+
+            <div class="dashboard-content ">
+                <div class="container ">
+                    <div class="row  ">
+                        <div class="sidebar border border-gray border-1 col-3 p-0 rounded-3 ">
+                            <div class="profile-details d-flex flex-column align-items-center justify-content-center position-relative">
+                                <div class="profile-bg"></div>
+                                <a href=""> <img class="profile-img" src="./images/dashboard/imgi_23_doctor-profile-img.jpg" alt=""></a>
+                                <h5>Dr Edalin Hendry</h4>
+                                <p class="doctor-desc text-darkgray">BDS, MDS - Oral & Maxillofacial Surgery</p>
+                                <span class="doctor-speciality fw-semibold text-secondary">Dentist</span>
+                            </div>
+
+                            <div class="availability px-3 py-4">
+                                <p class="fw-semibold mb-0">Availability</p>
+                                <select class="mt-2 form-select" aria-label="Default select example">
+                                    <option selected>I am Available Now</option>
+                                    <option value="1">Not Available</option>
+                                </select>
+                            </div>
+
+                            <div class="sidebar-links px-3 mt-4">
+                                <ul class="p-0 m-0">
+                                    <li class="link d-flex align-items-center bg-blue text-white"> <i class="fa-solid fa-braille me-2"></i><a href="" class="text-white" >Dashboard</a></li>
+                                    <li class="link d-flex align-items-center"> <i class="fa-regular fa-clipboard me-2"></i><a href="" class="" >Requests</a></li>
+                                    <li class="link d-flex align-items-center"><i class="fa-regular fa-calendar-days me-2"></i><a href="" class="" >Appointments</a></li>
+                                    <li class="link d-flex align-items-center"> <i class="fa-regular fa-calendar me-2"></i><a href="" class="" >Available Timings</a></li>
+                                    <li class="link d-flex align-items-center"> <i class="fa-solid fa-briefcase-medical me-2"></i><a href="" class="" >My Patients</a></li>
+                                    <li class="link d-flex align-items-center"> <i class="fa-regular fa-clock me-2"></i><a href="" class="" >Specialties & Services</a></li>
+                                    <li class="link d-flex align-items-center"> <i class="fa-regular fa-star me-2"></i><a href="" class="" >Reviews</a></li>
+                                    <li class="link d-flex align-items-center"> <i class="fa-regular fa-user me-2"></i><a href="" class="" >Accounts</a></li>
+                                    <li class="link d-flex align-items-center"> <i class="fa-regular fa-newspaper me-2"></i><a href="" class="" >Invoices</a></li>
+                                    <li class="link d-flex align-items-center"><i class="fa-solid fa-money-bill me-2"></i><a href="" class="" >Payout Settings</a></li>
+                                    <li class="link d-flex align-items-center"><i class="fa-regular fa-comments me-2"></i><a href="" class="" >Message</a></li>
+                                    <li class="link d-flex align-items-center"><i class="fa-regular fa-file-zipper me-2"></i><a href="" class="" >Blog</a></li>
+                                    <li class="link d-flex align-items-center"><i class="fa-solid fa-gear me-2"></i><a href="" class="" >Profile Settings</a></li>
+                                    <li class="link d-flex align-items-center"><i class="fa-solid fa-shield-halved me-2"></i><a href="" class="" >Socail Media</a></li>
+                                    <li class="link d-flex align-items-center"><i class="fa-solid fa-key me-2"></i><a href="" class="" >Change Password</a></li>
+                                    <li class="link d-flex align-items-center"><i class="fa-solid fa-arrow-right-from-bracket me-2"></i><a href="" class="" >Logout</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-9">
+                          <div class="ms-4">
+                              <div class="row gap-3  ">
+                                <div class="col-4 rounded-3  p-0">
+                                    <div class="dashboard-card mb-4 border rounded-3 d-flex align-items-center justify-content-between">
+                                      <div>
+                                        <p class="mb-0 fw-semibold mb-1">Total Patient</p>
+                                        <h4 class="fw-semibold">978</h4>
+                                        <span class="d-flex align-items-center text-green"><i class="fa-solid fa-arrow-up fs-13px me-1"></i>15% From Last Week</span>
+                                      </div>
+                                        <div class="card-icon d-flex align-items-center justify-content-center pe-2  ">
+                                            <i class="fa-solid fa-user-injured text-secondary"></i>
+                                        </div>
+                                    </div>
+                                    <div class="dashboard-card mb-4 border rounded-3 d-flex align-items-center justify-content-between">
+                                      <div>
+                                        <p class="mb-0 fw-semibold mb-1">Patients Today</p>
+                                        <h4 class="fw-semibold">80</h4>
+                                        <span class="d-flex align-items-center text-danger"><i class="fa-solid fa-arrow-up fs-13px me-1"></i>15% From Last Yesterday</span>
+                                      </div>
+                                        <div class="card-icon d-flex align-items-center justify-content-center pe-2  ">
+                                            <i class="fa-solid fa-user-clock text-secondary"></i>
+                                        </div>
+                                    </div>
+                                    <div class="dashboard-card border rounded-3 d-flex align-items-center justify-content-between">
+                                      <div>
+                                        <p class="mb-0 fw-semibold mb-1">Appointments Today</p>
+                                        <h4 class="fw-semibold">50</h4>
+                                        <span class="d-flex align-items-center text-green"><i class="fa-solid fa-arrow-up fs-13px me-1"></i>20% From yesterday</span>
+                                      </div>
+                                        <div class="card-icon d-flex align-items-center justify-content-center pe-2  ">
+                                            <i class="fa-solid fa-calendar-days text-secondary"></i>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="col appointment-table border rounded-3 p-0">
+                                    <div class="table-header border-bottom p-4 d-flex align-items-center justify-content-between">
+                                        <h5>Appointment</h5>
+                                    </div>
+                                    <div class="table-content ps-4 pt-4 pe-5 ">
+                                      <div class="table-row d-flex justify-content-between align-items-center mb-3">
+                                        <div class="test d-flex align-items-center ">
+                                          <a href="" class="img "><img src="./images/dashboard/appointments-imgs/imgi_27_profile-01.jpg" class="w-100 " alt=""></a>
+                                          <div class="ms-2">
+                                            <p class="mb-0 fw-semibold text-blue number">#Apt0001</p>
+                                            <a href=""><span class=" fw-semibold name">Adrian Marshall</span></a>
+                                          </div>
+                                        </div>
+                                        <div>
+                                          <p class="mb-0 fs-13px date">11 Nov 2024 10.45 AM</p>
+                                          <span class="banner">General</span>
+                                        </div>
+                                        <div class="table-btns d-flex align-items-center gap-2">
+                                          <a href="" class="accept-btn"><i class="fa-solid fa-check"></i></a>
+                                          <a href="" class="reject-btn"><i class="fa-solid fa-xmark"></i></a>
+                                        </div>
+                                    </div>
+                                      <div class="table-row d-flex justify-content-between align-items-center mb-3">
+                                        <div class="test d-flex align-items-center ">
+                                          <a href="" class="img "><img src="./images/dashboard/appointments-imgs/imgi_28_profile-02.jpg" class="w-100 " alt=""></a>
+                                          <div class="ms-2">
+                                            <p class="mb-0 fw-semibold text-blue number">#Apt0002</p>
+                                            <a href=""><span class=" fw-semibold name">Kelly Stevens</span></a>
+                                          </div>
+                                        </div>
+                                        <div>
+                                          <p class="mb-0 fs-13px date">10 Nov 2024 11.00 AM</p>
+                                          <span class="banner">Clinic Consulting</span>
+                                        </div>
+                                        <div class="table-btns d-flex align-items-center gap-2">
+                                          <a href="" class="accept-btn"><i class="fa-solid fa-check"></i></a>
+                                          <a href="" class="reject-btn"><i class="fa-solid fa-xmark"></i></a>
+                                        </div>
+                                    </div>
+                                      <div class="table-row d-flex justify-content-between align-items-center mb-3">
+                                        <div class="test d-flex align-items-center ">
+                                          <a href="" class="img "><img src="./images/dashboard/appointments-imgs/imgi_29_profile-03.jpg" class="w-100 " alt=""></a>
+                                          <div class="ms-2">
+                                            <p class="mb-0 fw-semibold text-blue number">#Apt0003</p>
+                                            <a href=""><span class=" fw-semibold name">Samual Anderson</span></a>
+                                          </div>
+                                        </div>
+                                        <div>
+                                          <p class="mb-0 fs-13px date">03 Nov 2024 02.00 PM</p>
+                                          <span class="banner">General</span>
+                                        </div>
+                                        <div class="table-btns d-flex align-items-center gap-2">
+                                          <a href="" class="accept-btn"><i class="fa-solid fa-check"></i></a>
+                                          <a href="" class="reject-btn"><i class="fa-solid fa-xmark"></i></a>
+                                        </div>
+                                    </div>
+                                      <div class="table-row d-flex justify-content-between align-items-center mb-3">
+                                        <div class="test d-flex align-items-center ">
+                                          <a href="" class="img "><img src="./images/dashboard/appointments-imgs/imgi_30_profile-04.jpg" class="w-100 " alt=""></a>
+                                          <div class="ms-2">
+                                            <p class="mb-0 fw-semibold text-blue number">#Apt0004</p>
+                                            <a href=""><span class=" fw-semibold name">Catherine Griffin</span></a>
+                                          </div>
+                                        </div>
+                                        <div>
+                                          <p class="mb-0 fs-13px date">01 Nov 2024 04.00 PM</p>
+                                          <span class="banner">Clinic Consulting</span>
+                                        </div>
+                                        <div class="table-btns d-flex align-items-center gap-2">
+                                          <a href="" class="accept-btn"><i class="fa-solid fa-check"></i></a>
+                                          <a href="" class="reject-btn"><i class="fa-solid fa-xmark"></i></a>
+                                        </div>
+                                    </div>
+                                      <div class="table-row d-flex justify-content-between align-items-center ">
+                                        <div class="test d-flex align-items-center ">
+                                          <a href="" class="img "><img src="./images/dashboard/appointments-imgs/imgi_31_profile-05.jpg" class="w-100 " alt=""></a>
+                                          <div class="ms-2">
+                                            <p class="mb-0 fw-semibold text-blue number">#Apt0005</p>
+                                            <a href=""><span class=" fw-semibold name">Robert Hutchinson</span></a>
+                                          </div>
+                                        </div>
+                                        <div>
+                                          <p class="mb-0 fs-13px date">28 Oct 2024 05.30 PM</p>
+                                          <span class="banner">General</span>
+                                        </div>
+                                        <div class="table-btns d-flex align-items-center gap-2">
+                                          <a href="" class="accept-btn"><i class="fa-solid fa-check"></i></a>
+                                          <a href="" class="reject-btn"><i class="fa-solid fa-xmark"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                          </div>
+
+                        </div>
+                        <!-- Weekly Overview -->
+                        <div class="row row-cols-12 gap-3">
+                            <div class="col-5 ms-2  mt-4" >
+                                <div class="chart rounded-3 border pb-4 pt-3 px-3 rounded-3" style="height: fit-content;">
+                                  <span class="d-flex align-items-center justify-content-between ">
+                                    <h5 class=" m-0">Weekly Overview</h5>
+                                    <p class="m-0 fw-bold">Mar 14 - Mar 21</p>
+                                  </span>
+                                  <div class="tabs mt-4 border-bottom pb-1">
+                                    <a href="" class="pb-1 active-tab bg-transparent me-2">Revenue</a>
+                                    <a href="" class="pb-1 border-0 bg-transparent text-darkgray">Appointments</a>
+                                  </div>
+                                  <div class="mt-4">
+                                    <img src="./images/dashboard/chart/download.svg" alt="">
+                                  </div>
+                                </div>
+
+                                <!-- Recent patients -->
+                                <div class="recent-patients mt-4  border rounded-3">
+                                  <div class="d-flex justify-content-between align-items-center border-bottom  px-3 py-3">
+                                    <h5 class="m-0">Recent Patients</h5>
+                                    <a href="" class="fw-semibold border-bottom border-primary border-2">View All</a>
+                                  </div>
+                                  <div class="patient-cards d-flex align-items-center justify-content-between gap-2 px-3 pb-3 mt-4">
+                                    <div class="patient-card p-3 rounded-3">
+                                      <div class="border-bottom pb-3 mb-2">
+                                        <a href="" class="patient-img "><img src="./images/dashboard/appointments-imgs/imgi_27_profile-01.jpg" alt="" class=""></a>
+                                        <a href="" class="patient-name"><p class="mb-0 mt-2 fw-semibold">Adrian Marshall</p></a>
+                                        <span class="fs-13px text-blue">Patient ID : P0001</span>
+                                      </div>
+                                      <p class="fs-13px fw-semibold">Last Appointment 15 Mar 2024</p>
+                                    </div>
+                                    <div class="patient-card p-3 rounded-3">
+                                      <div class="border-bottom pb-3 mb-2">
+                                        <a href="" class="patient-img "><img src="./images/dashboard/appointments-imgs/imgi_28_profile-02.jpg" alt="" class=""></a>
+                                        <a href="" class="patient-name"><p class="mb-0 mt-2 fw-semibold">Kelly Stevens</p></a>
+                                        <span class="fs-13px text-blue">Patient ID : P0002</span>
+                                      </div>
+                                      <p class="fs-13px fw-semibold">Last Appointment 13 Mar 2024</p>
+                                    </div>
+
+                                  </div>
+                                </div>
+
+                            
+
+                            </div>
+                            <!-- upcoming appointment -->
+                            <div class="col p-0   mt-4 ">
+                                <div class="bg-blue upcoming-appointment text-white rounded-3 p-4 w-100">
+                                    <h5>Upcoming Appointments</h5>
+                                    <div class=" d-flex align-items-center profile-details mt-4 pb-3 mb-3 border-bottom">
+                                        <div class="d-flex align-items-center test2">
+                                            <a href="" class="profile-img"><img src="./images/dashboard/appointments-imgs/imgi_27_profile-01.jpg" class="w-100 rounded-3 " alt=""></a>
+                                            <div class="ms-2">
+                                              <p class="mb-0 fw-semibold  number mb-1">#Apt0001</p>
+                                              <span class=" fw-semibold name">Adrian Marshall</span>
+                                            </div>
+                                        </div>
+                                        <div>
+                                          <p class="m-0">General Visit</p>
+                                          <span class="mt-1">Today, 10:45 AM</span>                        
+                                      </div>
+                                    </div>
+                                    <div class=" d-flex align-items-center  justify-content-between ">
+                                        <span><i class="fa-solid fa-video me-1"></i>Video Appointment</span>
+                                        <div class="">
+                                          <button class="upcoming-appointment-btn rounded-pill border-0 me-2">Chat Now</button>
+                                          <button class="upcoming-appointment-btn rounded-pill border-0">Start Appointment</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Recent Invoices -->
+                                  <div class="col appointment-table border rounded-3 mt-4 p-0">
+                                    <div class="table-header border-bottom py-3 px-4   d-flex align-items-center justify-content-between">
+                                        <h5 class="mb-0">Recent Invoices</h5>
+                                        <a href="" class="fw-semibold border-bottom border-2 border-primary">View All</a>
+                                    </div>
+                                    <div class="table-content ps-4 pt-4 pe-5 pb-4">
+                                      <div class="table-row d-flex justify-content-between align-items-center mb-3">
+                                        <div class="test2 d-flex align-items-center ">
+                                          <a href="" class="special-img "><img src="./images/dashboard/appointments-imgs/imgi_27_profile-01.jpg" class="w-100 " alt=""></a>
+                                          <div class="ms-2">
+                                            <a href=""><span class=" fw-semibold name">Adrian </span></a>
+                                            <p class="mb-0 fw-semibold text-blue number">#Apt0001</p>
+                                          </div>
+                                        </div>
+                                        <div>
+                                          <p class="mb-0 fs-13px date text-darkgray">Amount</p>
+                                          <span class="">$450</span>
+                                        </div>
+                                        <div class="">
+                                          <p class="mb-0 fs-13px date text-darkgray">Paid On</p>
+                                          <span class="">11 Nov 2024</span>
+                                        </div>
+                                        <div class="table-btns d-flex align-items-center gap-2">
+                                          <a href="" class="view-btn"><i class="fa-solid fa-eye"></i></a>
+                                        </div>
+                                    </div>
+                                      <div class="table-row d-flex justify-content-between align-items-center mb-3">
+                                        <div class="test2 d-flex align-items-center ">
+                                          <a href="" class="special-img "><img src="./images/dashboard/appointments-imgs/imgi_28_profile-02.jpg" class="w-100 " alt=""></a>
+                                          <div class="ms-2">
+                                            <a href=""><span class=" fw-semibold name">Kelly </span></a>
+                                            <p class="mb-0 fw-semibold text-blue number">#Apt0002</p>
+                                          </div>
+                                        </div>
+                                        <div>
+                                          <p class="mb-0 fs-13px date text-darkgray">Paid On</p>
+                                          <span class="">10 Nov 2024</span>
+                                        </div>
+                                        <div class="">
+                                          <p class="mb-0 fs-13px date text-darkgray">Amount</p>
+                                          <span class="">$500</span>
+                                        </div>
+                                        <div class="table-btns d-flex align-items-center gap-2">
+                                          <a href="" class="view-btn"><i class="fa-solid fa-eye"></i></a>
+                                        </div>
+                                    </div>
+                                      <div class="table-row d-flex justify-content-between align-items-center mb-3">
+                                        <div class="test2 d-flex align-items-center ">
+                                          <a href="" class="special-img "><img src="./images/dashboard/appointments-imgs/imgi_29_profile-03.jpg" class="w-100 " alt=""></a>
+                                          <div class="ms-2">
+                                            <a href=""><span class=" fw-semibold name">Samual </span></a>
+                                            <p class="mb-0 fw-semibold text-blue number">#Apt0003</p>
+                                          </div>
+                                        </div>
+                                        <div>
+                                          <p class="mb-0 fs-13px date text-darkgray">Paid On</p>
+                                          <span class="">03 Nov 2024</span>
+                                        </div>
+                                        <div class="">
+                                          <p class="mb-0 fs-13px date text-darkgray">Amount</p>
+                                          <span class="">$320</span>
+                                        </div>
+                                        <div class="table-btns d-flex align-items-center gap-2">
+                                          <a href="" class="view-btn"><i class="fa-solid fa-eye"></i></a>
+                                        </div>
+                                    </div>
+                                      <div class="table-row d-flex justify-content-between align-items-center mb-3">
+                                        <div class="test2 d-flex align-items-center ">
+                                          <a href="" class="special-img "><img src="./images/dashboard/appointments-imgs/imgi_30_profile-04.jpg" class="w-100 " alt=""></a>
+                                          <div class="ms-2">
+                                            <a href=""><span class=" fw-semibold name">Catherine </span></a>
+                                            <p class="mb-0 fw-semibold text-blue number">#Apt0004</p>
+                                          </div>
+                                        </div>
+                                        <div>
+                                          <p class="mb-0 fs-13px date text-darkgray">Paid On</p>
+                                          <span class="">01 Nov 2024</span>
+                                        </div>
+                                        <div class="">
+                                          <p class="mb-0 fs-13px date text-darkgray">Amount</p>
+                                          <span class="">$240</span>
+                                        </div>
+                                        <div class="table-btns d-flex align-items-center gap-2">
+                                          <a href="" class="view-btn"><i class="fa-solid fa-eye"></i></a>
+                                        </div>
+                                    </div>
+                                      <div class="table-row d-flex justify-content-between align-items-center mb-3">
+                                        <div class="test2 d-flex align-items-center ">
+                                          <a href="" class="special-img "><img src="./images/dashboard/appointments-imgs/imgi_31_profile-05.jpg" class="w-100 " alt=""></a>
+                                          <div class="ms-2">
+                                            <a href=""><span class=" fw-semibold name">Robert </span></a>
+                                            <p class="mb-0 fw-semibold text-blue number">#Apt0005</p>
+                                          </div>
+                                        </div>
+                                        <div>
+                                          <p class="mb-0 fs-13px date text-darkgray">Paid On</p>
+                                          <span class="">28 Oct 2024</span>
+                                        </div>
+                                        <div class="">
+                                          <p class="mb-0 fs-13px date text-darkgray">Amount</p>
+                                          <span class="">$380</span>
+                                        </div>
+                                        <div class="table-btns d-flex align-items-center gap-2">
+                                          <a href="" class="view-btn"><i class="fa-solid fa-eye"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                                
+                </div>
+
+                
+            </div>
+                <!-- Notifications -->
+                <div class="row row-cols-12">
+                  <div class=" col-7 mt-4 notifications">
+                    <div class="ms-2 me-3 border rounded-3  ">
+                      <div class="d-flex align-items-center justify-content-between mb-3 border-bottom py-3 px-3">
+                        <h5 class="m-0">Notifications</h5>
+                        <a href="" class="fw-semibold border-bottom border-primary border-2">View All</a>
+                      </div>
+                      <div class="alerts ps-4 pt-3 pb-5">
+                          <div class="d-flex align-items-center mb-4">
+                            <div class="alert-icon d-flex align-items-center justify-content-center me-2">
+                              <i class="fa-solid fa-bell text-purple"></i>
+                            </div>
+                            <div class="">
+                              <a href="" class="alert-content"><p class="mb-0 ">Booking Confirmed on <span class="fw-semibold">21 Mar 2024</span> 10:30 AM</p></a>
+                              <span class="fs-12px fs-13px fw-semibold">Just Now</span>
+                            </div>
+                          </div>
+                          <div class="d-flex align-items-center mb-4">
+                            <div class="alert-icon d-flex align-items-center justify-content-center me-2">
+                              <i class="fa-solid fa-star text-blue"></i>
+                            </div>
+                            <div class="">
+                              <a href="" class="alert-content"><p class="mb-0 ">You have a <span class="fw-semibold">New</span> Review for your Appointment</p></a>
+                              <span class="fs-12px fs-13px fw-semibold">5 Days ago </span>
+                            </div>
+                          </div>
+                          <div class="d-flex align-items-center mb-4">
+                            <div class="alert-icon d-flex align-items-center justify-content-center me-2">
+                              <i class="fa-solid fa-calendar-check text-danger"></i>
+                            </div>
+                            <div class="">
+                              <a href="" class="alert-content"><p class="mb-0 ">You have Appointment with <span class="fw-semibold">Ahmed</span> by 1:20 PM</p></a>
+                              <span class="fs-12px fs-13px fw-semibold">12:55 PM</span>
+                            </div>
+                          </div>
+                          <div class="d-flex align-items-center mb-4">
+                            <div class="alert-icon d-flex align-items-center justify-content-center me-2">
+                              <i class="fa-solid fa-money-bill-1-wave text-warning"></i>
+                            </div>
+                            <div class="">
+                              <a href="" class="alert-content"><p class="mb-0 ">Send an amount of <span class="fw-semibold">$200</span> for an Appointment by 01:20 PM</p></a>
+                              <span class="fs-12px fs-13px fw-semibold">2 Days ago</span>
+                            </div>
+                          </div>
+                          <div class="d-flex align-items-center">
+                            <div class="alert-icon d-flex align-items-center justify-content-center me-2">
+                              <i class="fa-solid fa-star text-blue"></i>
+                            </div>
+                            <div class="">
+                              <a href="" class="alert-content"><p class="mb-0 ">You have a <span class="fw-semibold">New</span> Review for your Appointment</p></a>
+                              <span class="fs-12px fs-13px fw-semibold">5 Days ago</span>
+                            </div>
+                          </div>
+
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <!-- Clincs & Availability -->
+                  <div class="col-5 p-0 mt-4 rounded-3 border">
+                      <div class="border-bottom ">
+                        <h5 class="px-3 py-3 mb-0 ">Clinics & Availability</h5>
+                      </div>
+                      <div class="clinics p-4">
+                        <div class="clinic p-2 rounded-3 mb-3">
+                          <div class="details d-flex align-items-center justify-content-between m-2">
+                            <span class="d-flex align-items-center ">
+                              <img src="./images/dashboard/clinics/imgi_33_clinic-02.jpg" alt="" >
+                              <p class="m-0 p-0 fw-semibold ms-2">Sofi's Clinic</p>
+                            </span>
+                            <span class="fw-semibold">$900</span>
+                          </div>
+                          <div class="open-times bg-white m-2 mt-2 p-3 rounded-3 d-flex align-items-center justify-content-between">
+                            <div class="">
+                                <p class="mb-2"><span class="fw-semibold">Tue :</span> 07:00 AM - 09:00 PM</p>
+                                <p class="mb-0"><span class="fw-semibold">Wed :</span> 07:00 AM - 09:00 PM</p>
+                            </div>
+                            <div class="">
+                              <a href="" class="change-btn fw-semibold">Change</a>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="clinic p-2 rounded-3">
+                          <div class="details d-flex align-items-center justify-content-between m-2">
+                            <span class="d-flex align-items-center ">
+                              <img src="./images/dashboard/clinics/imgi_34_clinic-01.jpg" alt="" >
+                              <p class="m-0 p-0 fw-semibold ms-2">The Family Dentistry Clinic</p>
+                            </span>
+                            <span class="fw-semibold">$900</span>
+                          </div>
+                          <div class="open-times bg-white m-2 mt-2 p-3 rounded-3 d-flex align-items-center justify-content-between">
+                            <div class="">
+                                <p class="mb-2"><span class="fw-semibold">Tue :</span> 07:00 AM - 09:00 PM</p>
+                                <p class="mb-0"><span class="fw-semibold">Wed :</span> 07:00 AM - 09:00 PM</p>
+                            </div>
+                            <div class="">
+                              <a href="" class="change-btn fw-semibold">Change</a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    
+    
+    
+        <div class="footer bg-danger mt-5 ">
+          <div class="container">
+            <div class="footer-sections row ">
+              <div class="section col-2">
+                <h5  class="fw-bold">Comapny</h5 >
+                <ul class="p-0">
+                  <li class="mb-3 mt-4"><a href="" class="footer-link ">About</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Features</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Works</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Careers</a></li>
+                  <li class="mb-2"><a href="" class="footer-link ">Locations</a></li>
+                </ul>
+              </div>
+              <div class="section col-2">
+                <h5  class="fw-bold">Treatments</h5 >
+                <ul class="p-0">
+                  <li class="mb-3 mt-4"><a href="" class="footer-link ">Detnal</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Cardiac</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Spinal Cord</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Hair Growth</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Anemia & Disorder</a></li>
+                </ul>
+              </div>
+              <div class="section col-2">
+                <h5  class="fw-bold">Specialities</h5 >
+                <ul class="p-0">
+                  <li class="mb-3 mt-4"><a href="" class="footer-link ">Transplant</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Cardiologist</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Oncology</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Pediatrics</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Gynacology</a></li>
+                </ul>
+              </div>
+              <div class="section col-2">
+                <h5  class="fw-bold">Utilites</h5 >
+                <ul class="p-0">
+                  <li class="mb-3 mt-4"><a href="" class="footer-link ">Pricing</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Contact</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Request A Quote</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Premium Membership</a></li>
+                  <li class="mb-3"><a href="" class="footer-link ">Integrations</a></li>
+                </ul>
+              </div>
+              <div class="section col ">
+                <h5  class="fw-bold">Newsletter</h5 >
+                  <div class="mt-4">
+                    <p class="mb-2">Subscribe & Stay Updated from the Doccure</p>
+                    <div class="bg-white p-2 rounded-pill border d-flex align-items-center justify-content-between"> 
+                      <input type="text" class="p-2" placeholder="Enter Email Address">
+                      <button class="send-btn fw-bold"><i class="fa-solid fa-paper-plane me-1 "></i>Send</button>
+                    </div>
+                  </div>
+                  <div class="mt-4">
+                    <h5 class="fw-bold">Connect With Us</h5>
+                    <ul class="social d-flex align-items-center ps-0 mt-3">
+                      <li><a href="" class="social-link me-2 "><i class="fa-brands fa-facebook"></i></a></li>
+                      <li><a href="" class="social-link me-2 "><i class="fa-brands fa-x-twitter"></i></a></li>
+                      <li><a href="" class="social-link me-2 "><i class="fa-brands fa-instagram"></i></a></li>
+                      <li><a href="" class="social-link me-2 "><i class="fa-brands fa-linkedin"></i></a></li>
+                      <li><a href="" class="social-link "><i class="fa-brands fa-pinterest"></i></a></li>
+                    </ul>
+                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom ">
+					<div class="container">
+
+						<div class="copyright d-flex align-items-center justify-content-between py-2">
+							<div class="copyright-text mb-0">
+								<p class="mb-0">Copyright © 2025 Doccure. All Rights Reserved</p>
+							</div>
+
+							<div class="copyright-menu">
+								<ul class="policy-menu mb-0 d-flex p-0">
+									<li><a href="#">Legal Notice</a></li>
+									<li><a href="" class="special mx-3 position-relative">Privacy Policy</a></li>
+									<li><a href="#">Refund Policy</a></li>
+								</ul>
+							</div>
+							<ul class="payment-method d-flex align-items-center p-0 m-0">
+								<li><a href="#"><img src="./images/footer/payment/imgi_35_card-01.svg" alt="Img"></a></li>
+								<li><a href="#"><img src="./images/footer/payment/imgi_36_card-02.svg" alt="Img"></a></li>
+								<li><a href="#"><img src="./images/footer/payment/imgi_38_card-04.svg" alt="Img"></a></li>
+								<li><a href="#"><img src="./images/footer/payment/imgi_39_card-05.svg" alt="Img"></a></li>
+								<li><a href="#"><img src="./images/footer/payment/imgi_40_card-06.svg" alt="Img"></a></li>
+							</ul>
+						</div>
+					
+					</div>
+				</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
